@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  background-color: #fdfbf7;
+  background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100' height='100' filter='url(%23noise)' opacity='0.08'/%3E%3C/svg%3E");
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e0;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a0aec0;
+}
+
+.doodle-border {
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+  border: 2px solid #4a5568;
+}
+
+/* Handwritten class for headings */
+.font-handwritten {
+  font-family: 'Patrick Hand', cursive;
+}
+
+/* Nostalgic Button Shape */
+.btn-nostalgia {
+  background: #ff7e5f;
+  color: white;
+  font-family: 'Patrick Hand', cursive;
+  font-size: 1.5rem;
+  padding: 0.75rem 2.5rem;
+  border-radius: 50px 25px 50px 25px;
+  box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-nostalgia:hover {
+  transform: scale(1.05) translateY(-2px);
+  background: #ff6b4a;
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.15);
+}
+
+.btn-nostalgia-outline {
+  background: transparent;
+  color: #4a5568;
+  border: 2px solid #4a5568;
+  font-family: 'Patrick Hand', cursive;
+  font-size: 1.5rem;
+  padding: 0.75rem 2.5rem;
+  border-radius: 50px 25px 50px 25px;
+  transition: all 0.3s ease;
+}
+
+.btn-nostalgia-outline:hover {
+  background: #4a5568;
+  color: white;
+  transform: scale(1.05);
+}
+
+.collection-text {
+  color: #ff7e5f;
+}
+
+textarea {
+  resize: none !important;
+}
+
+/* Clothesline Sway Animations */
+@keyframes sway {
+
+  0%,
+  100% {
+    transform: rotate(-3deg);
+  }
+
+  25% {
+    transform: rotate(4deg);
+  }
+
+  50% {
+    transform: rotate(-2deg);
+  }
+
+  75% {
+    transform: rotate(3deg);
+  }
+}
+
+.animate-sway {
+  animation: sway 3s ease-in-out infinite;
+}
+
+.animate-sway-delayed {
+  animation: sway 3.5s ease-in-out infinite 0.5s;
+}
+
+.animate-sway-slow {
+  animation: sway 4s ease-in-out infinite 1s;
+}

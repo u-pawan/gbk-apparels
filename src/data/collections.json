@@ -1,0 +1,192 @@
+{
+    "collections": [
+        {
+            "id": 1,
+            "name": "Sunset Cotton Shirt",
+            "price": "₹1,299",
+            "category": "Casual",
+            "description": "Soft, breathable cotton perfect for everyday comfort. Made from 100% premium cotton.",
+            "image": "/src/assets/collections/casual-shirt.jpg",
+            "colors": [
+                "Orange",
+                "Blue",
+                "White"
+            ],
+            "sizes": [
+                "S",
+                "M",
+                "L",
+                "XL",
+                "XXL"
+            ],
+            "inStock": true
+        },
+        {
+            "id": 2,
+            "name": "Royal Embroidered Kurta",
+            "price": "₹2,499",
+            "category": "Ethnic",
+            "description": "Handcrafted traditional kurta with intricate embroidery details. Features a classic mandarin collar and comfortable straight fit.",
+            "image": "/src/assets/collections/ethnic-kurta.jpg",
+            "colors": [
+                "Blue",
+                "Black",
+                "Maroon"
+            ],
+            "sizes": [
+                "S",
+                "M",
+                "L",
+                "XL",
+                "XXL",
+                "XXXL"
+            ],
+            "inStock": true
+        },
+        {
+            "id": 3,
+            "name": "Premium Elephant-Grey Formal Shirt",
+            "price": "₹1,899",
+            "category": "Formal",
+            "description": "Pristine Elephant-Grey formal shirt with premium cotton fabric. Features sharp collar, button cuffs, and impeccable tailoring.",
+            "image": "/src/assets/collections/formal-elephant-grey.jpg",
+            "colors": [
+                "White",
+                "Light Blue",
+                "Pink"
+            ],
+            "sizes": [
+                "38",
+                "40",
+                "42",
+                "44",
+                "46"
+            ],
+            "inStock": true
+        },
+        {
+            "id": 4,
+            "name": "Floral Summer Dress",
+            "price": "₹1,799",
+            "category": "Casual",
+            "description": "Light and breezy summer dress with beautiful floral prints.",
+            "image": "/src/assets/collections/casual-dress.jpg",
+            "colors": [
+                "Floral Pink",
+                "Floral Blue",
+                "Floral Yellow"
+            ],
+            "sizes": [
+                "XS",
+                "S",
+                "M",
+                "L",
+                "XL"
+            ],
+            "inStock": true
+        },
+        {
+            "id": 5,
+            "name": "Traditional Saree",
+            "price": "₹4,999",
+            "category": "Ethnic",
+            "description": "Elegant saree with traditional patterns and rich fabric. Features detailed border work and comes with matching blouse piece.",
+            "image": "/src/assets/collections/ethnic-saree.jpg",
+            "colors": [
+                "Red",
+                "Green",
+                "Blue",
+                "Purple"
+            ],
+            "sizes": [
+                "One Size"
+            ],
+            "inStock": true
+        },
+        {
+            "id": 6,
+            "name": "Executive Dusty-Rose Shirt",
+            "price": "₹5,999",
+            "category": "Formal",
+            "description": "Sophisticated Dusty-Rose shirt with slim-fit design. Premium wool blend fabric with peaked lapels and two-button closure.",
+            "image": "/src/assets/collections/formal-dusty-rose.jpg",
+            "colors": [
+                "Charcoal",
+                "Navy",
+                "Black"
+            ],
+            "sizes": [
+                "38",
+                "40",
+                "42",
+                "44",
+                "46"
+            ],
+            "inStock": true
+        },
+        {
+            "id": 7,
+            "name": "Denim Casual Jeans",
+            "price": "₹1,599",
+            "category": "Casual",
+            "description": "Classic fit denim jeans. Durable and comfortable for daily wear.",
+            "image": "/src/assets/collections/casual-jeans.jpg",
+            "colors": [
+                "Blue",
+                "Black",
+                "Grey"
+            ],
+            "sizes": [
+                "28",
+                "30",
+                "32",
+                "34",
+                "36",
+                "38"
+            ],
+            "inStock": true
+        },
+        {
+            "id": 8,
+            "name": "Designer Lehenga",
+            "price": "₹8,999",
+            "category": "Ethnic",
+            "description": "Luxurious silk lehenga with stunning embellishments and intricate zari work. Complete set with choli and dupatta.",
+            "image": "/src/assets/collections/ethnic-lehenga.jpg",
+            "colors": [
+                "Pink",
+                "Green",
+                "Blue",
+                "Red"
+            ],
+            "sizes": [
+                "S",
+                "M",
+                "L",
+                "XL"
+            ],
+            "inStock": true
+        },
+        {
+            "id": 9,
+            "name": "Classic Sky-Blue Shirt",
+            "price": "₹3,999",
+            "category": "Formal",
+            "description": "Sharp Sky-Blue shirt with notch lapels and structured shoulders. Features premium lining and stylish metal buttons.",
+            "image": "/src/assets/collections/formal-sky-blue.jpg",
+            "colors": [
+                "Sky-Blue",
+                "Black",
+                "Grey"
+            ],
+            "sizes": [
+                "38",
+                "40",
+                "42",
+                "44",
+                "46"
+            ],
+            "inStock": true
+        }
+    ]
+}
