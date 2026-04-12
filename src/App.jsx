@@ -1,20 +1,33 @@
-// src/App.jsx
+import { Routes, Route, useLocation } from 'react-router-dom'
+import { AnimatePresence } from 'framer-motion'
 import Navbar from './components/Navbar'
-import Hero from './components/Hero'
-import Story from './components/Story'
-import Products from './components/Products'
-import CustomTailor from './components/CustomTailor'
 import Footer from './components/Footer'
+import Home from './pages/Home'
+import OurStory from './pages/OurStory'
+import Collection from './pages/Collection'
+import CustomFit from './pages/CustomFit'
+
+function AnimatedRoutes() {
+  const location = useLocation()
+  return (
+    <AnimatePresence mode="wait">
+      <Routes location={location} key={location.pathname}>
+        <Route path="/" element={<Home />} />
+        <Route path="/our-story" element={<OurStory />} />
+        <Route path="/collection" element={<Collection />} />
+        <Route path="/custom-fit" element={<CustomFit />} />
+        <Route path="*" element={<Home />} />
+      </Routes>
+    </AnimatePresence>
+  )
+}
 
 export default function App() {
   return (
-    <>
+    <div className="min-h-screen bg-surface font-body text-on-surface">
       <Navbar />
-      <Hero />
-      <Story />
-      <Products />
-      <CustomTailor />
+      <AnimatedRoutes />
       <Footer />
-    </>
+    </div>
   )
 }
