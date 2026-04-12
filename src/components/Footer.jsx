@@ -36,7 +36,7 @@ export default function Footer() {
                   <span className="material-symbols-outlined text-xl" style={{ fontSize: '20px' }}>photo_camera</span>
                 </a>
                 <a
-                  href="https://maps.app.goo.gl/TKDwwRb416xvuFra7"
+                  href="https://share.google/3CugdNVGMTjkmF8pa"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:text-orange-400 hover:bg-slate-700 transition-all"
@@ -97,7 +97,7 @@ export default function Footer() {
                 </li>
                 <li>
                   <a
-                    href="https://maps.app.goo.gl/TKDwwRb416xvuFra7"
+                    href="https://share.google/3CugdNVGMTjkmF8pa"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="hover:text-orange-400 transition-colors flex items-center gap-2"
@@ -146,7 +146,7 @@ export default function Footer() {
               </button>
               <span className="text-slate-700">·</span>
               <a
-                href="https://maps.app.goo.gl/TKDwwRb416xvuFra7"
+                href="https://share.google/3CugdNVGMTjkmF8pa"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-slate-500 hover:text-orange-400 transition-colors"

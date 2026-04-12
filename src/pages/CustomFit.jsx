@@ -2,6 +2,7 @@ import { useEffect, useState, useRef } from 'react'
 import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import emailjs from '@emailjs/browser'
+import EditableText from '../components/EditableText'
 import fm2 from '../assets/image/fm_2.png'
 
 const pageVariants = {
@@ -90,26 +91,31 @@ export default function CustomFit() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-7">
             <h1 className="font-headline text-5xl md:text-7xl font-bold leading-[1.1] mb-8 text-on-surface tracking-tight">
-              The Art of <br />
-              <span className="text-primary italic">Precision</span> Tailoring.
+              <EditableText contentKey="customfit.heroLine1" fallback="The Art of" tag="span" />
+              {' '}<br />
+              <EditableText contentKey="customfit.heroLine2" fallback="Precision Tailoring." tag="span" className="text-primary italic" />
             </h1>
-            <p className="text-xl text-secondary max-w-lg leading-relaxed mb-10 font-body">
-              Beyond off-the-rack. GBK Apparels — Hyderabad's premier label manufacturer — delivers a custom fit experience where every stitch is mapped to your unique silhouette. From individual bespoke pieces to bulk corporate uniforms.
-            </p>
+            <EditableText
+              contentKey="customfit.heroSubtitle"
+              fallback="Beyond off-the-rack. GBK Apparels — Hyderabad's premier label manufacturer — delivers a custom fit experience where every stitch is mapped to your unique silhouette."
+              tag="p"
+              multiline
+              className="text-xl text-secondary max-w-lg leading-relaxed mb-10 font-body"
+            />
             <div className="flex items-center gap-10">
               <div className="flex flex-col">
-                <span className="text-3xl md:text-4xl font-headline font-bold text-primary">42+</span>
-                <span className="font-label text-xs uppercase tracking-widest text-outline">Measurements</span>
+                <EditableText contentKey="customfit.stat1Value" fallback="42+" tag="span" className="text-3xl md:text-4xl font-headline font-bold text-primary" />
+                <EditableText contentKey="customfit.stat1Label" fallback="Measurements" tag="span" className="font-label text-xs uppercase tracking-widest text-outline" />
               </div>
               <div className="w-px h-12 bg-outline-variant/30" />
               <div className="flex flex-col">
-                <span className="text-3xl md:text-4xl font-headline font-bold text-primary">30+</span>
-                <span className="font-label text-xs uppercase tracking-widest text-outline">Years in Hyderabad</span>
+                <EditableText contentKey="customfit.stat2Value" fallback="30+" tag="span" className="text-3xl md:text-4xl font-headline font-bold text-primary" />
+                <EditableText contentKey="customfit.stat2Label" fallback="Years in Hyderabad" tag="span" className="font-label text-xs uppercase tracking-widest text-outline" />
               </div>
               <div className="w-px h-12 bg-outline-variant/30" />
               <div className="flex flex-col">
-                <span className="text-3xl md:text-4xl font-headline font-bold text-primary">5000+</span>
-                <span className="font-label text-xs uppercase tracking-widest text-outline">Labels Made</span>
+                <EditableText contentKey="customfit.stat3Value" fallback="5000+" tag="span" className="text-3xl md:text-4xl font-headline font-bold text-primary" />
+                <EditableText contentKey="customfit.stat3Label" fallback="Labels Made" tag="span" className="font-label text-xs uppercase tracking-widest text-outline" />
               </div>
             </div>
           </div>
@@ -321,7 +327,7 @@ export default function CustomFit() {
             </a>
             {' '}·{' '}
             <a
-              href="https://maps.app.goo.gl/TKDwwRb416xvuFra7"
+              href="https://share.google/3CugdNVGMTjkmF8pa"
               target="_blank"
               rel="noopener noreferrer"
               className="text-primary font-semibold hover:underline"
